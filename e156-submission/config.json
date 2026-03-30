@@ -1,0 +1,57 @@
+{
+  "title": "CT.gov Industry Family Repeaters",
+  "slug": "ctgov-industry-family-repeaters",
+  "author": "Mahmood Ahmad",
+  "date": "2026-03-29",
+  "path": "C:\\Projects\\ctgov-industry-family-repeaters",
+  "type": "methods",
+  "primary_estimand": "Industry sponsor missing-results counts within intervention families among eligible older CT.gov studies",
+  "summary": "A standalone E156 project on how repeat-offender industry sponsors change once intervention family and geography are held fixed.",
+  "body": "Which industry sponsors keep reappearing once older CT.gov studies are split by intervention family rather than treated as one pooled industry backlog? We analysed 249,507 eligible older closed interventional studies from the March 29, 2026 full-registry snapshot and isolated industry-sponsored records with intervention families and country locations. The project compares sponsor-level missing-results counts, no-results rates, ghost-protocol rates, and geography contrasts across drug, device, procedure, biological, and dietary-supplement industry portfolios. In drug studies, GlaxoSmithKline carried 1,033 missing-results studies, ahead of Boehringer Ingelheim at 847 and AstraZeneca at 845. Industry procedure studies were smaller but still uneven, while industry no-results rates rose from 27.3 percent in mixed U.S.-plus-non-U.S. portfolios to 70.9 percent in no-U.S. portfolios and 65.9 percent in selected no-country records. Industry hiddenness therefore depends strongly on modality and geography, so a pooled industry leaderboard understates where backlog concentrates most severely. Industry, sponsor, and intervention labels are registry-entered fields rather than audited corporate, legal, or therapeutic classifications.",
+  "sentences": [
+    {
+      "role": "Question",
+      "text": "Which industry sponsors keep reappearing once older CT.gov studies are split by intervention family rather than treated as one pooled industry backlog?"
+    },
+    {
+      "role": "Dataset",
+      "text": "We analysed 249,507 eligible older closed interventional studies from the March 29, 2026 full-registry snapshot and isolated industry-sponsored records with intervention families and country locations."
+    },
+    {
+      "role": "Method",
+      "text": "The project compares sponsor-level missing-results counts, no-results rates, ghost-protocol rates, and geography contrasts across drug, device, procedure, biological, and dietary-supplement industry portfolios."
+    },
+    {
+      "role": "Primary result",
+      "text": "In drug studies, GlaxoSmithKline carried 1,033 missing-results studies, ahead of Boehringer Ingelheim at 847 and AstraZeneca at 845."
+    },
+    {
+      "role": "Secondary result",
+      "text": "Industry procedure studies were smaller but still uneven, while industry no-results rates rose from 27.3 percent in mixed U.S.-plus-non-U.S. portfolios to 70.9 percent in no-U.S. portfolios and 65.9 percent in selected no-country records."
+    },
+    {
+      "role": "Interpretation",
+      "text": "Industry hiddenness therefore depends strongly on modality and geography, so a pooled industry leaderboard understates where backlog concentrates most severely."
+    },
+    {
+      "role": "Boundary",
+      "text": "Industry, sponsor, and intervention labels are registry-entered fields rather than audited corporate, legal, or therapeutic classifications."
+    }
+  ],
+  "notes": {
+    "app": "CT.gov Industry Family Repeaters dashboard",
+    "data": "249,507 eligible older closed interventional studies, with industry records grouped by intervention family and geography",
+    "code": "https://github.com/mahmood726-cyber/ctgov-industry-family-repeaters",
+    "doi": "",
+    "version": "1.0.0",
+    "date": "2026-03-29",
+    "validation": "FULL REGISTRY RUN"
+  },
+  "affiliation": "Tahir Heart Institute",
+  "email": "author@example.com",
+  "references": [
+    "ClinicalTrials.gov API v2. National Library of Medicine. Accessed March 29, 2026.",
+    "Zarin DA, Tse T, Williams RJ, Carr S. Trial reporting in ClinicalTrials.gov. N Engl J Med. 2016;375(20):1998-2004.",
+    "DeVito NJ, Bacon S, Goldacre B. Compliance with legal requirement to report clinical trial results on ClinicalTrials.gov: a cohort study. Lancet. 2020;395(10221):361-369."
+  ]
+}
