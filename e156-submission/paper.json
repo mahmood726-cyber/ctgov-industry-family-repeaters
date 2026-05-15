@@ -1,0 +1,96 @@
+{
+  "title": "CT.gov Industry Family Repeaters",
+  "slug": "ctgov-industry-family-repeaters",
+  "author": "Mahmood Ahmad",
+  "date": "2026-03-29",
+  "body": "Which industry sponsors keep reappearing once older CT.gov studies are split by intervention family rather than treated as one pooled industry backlog? We analysed 249,507 eligible older closed interventional studies from the March 29, 2026 full-registry snapshot and isolated industry-sponsored records with intervention families and country locations. The project compares sponsor-level missing-results counts, no-results rates, ghost-protocol rates, and geography contrasts across drug, device, procedure, biological, and dietary-supplement industry portfolios. In drug studies, GlaxoSmithKline carried 1,033 missing-results studies, ahead of Boehringer Ingelheim at 847 and AstraZeneca at 845. Industry procedure studies were smaller but still uneven, while industry no-results rates rose from 27.3 percent in mixed U.S.-plus-non-U.S. portfolios to 70.9 percent in no-U.S. portfolios and 65.9 percent in selected no-country records. Industry hiddenness therefore depends strongly on modality and geography, so a pooled industry leaderboard understates where backlog concentrates most severely. Industry, sponsor, and intervention labels are registry-entered fields rather than audited corporate, legal, or therapeutic classifications.",
+  "word_count": 156,
+  "sentence_count": 7,
+  "sentences": [
+    {
+      "role": "Question",
+      "text": "Which industry sponsors keep reappearing once older CT.gov studies are split by intervention family rather than treated as one pooled industry backlog?"
+    },
+    {
+      "role": "Dataset",
+      "text": "We analysed 249,507 eligible older closed interventional studies from the March 29, 2026 full-registry snapshot and isolated industry-sponsored records with intervention families and country locations."
+    },
+    {
+      "role": "Method",
+      "text": "The project compares sponsor-level missing-results counts, no-results rates, ghost-protocol rates, and geography contrasts across drug, device, procedure, biological, and dietary-supplement industry portfolios."
+    },
+    {
+      "role": "Primary result",
+      "text": "In drug studies, GlaxoSmithKline carried 1,033 missing-results studies, ahead of Boehringer Ingelheim at 847 and AstraZeneca at 845."
+    },
+    {
+      "role": "Secondary result",
+      "text": "Industry procedure studies were smaller but still uneven, while industry no-results rates rose from 27.3 percent in mixed U.S.-plus-non-U.S. portfolios to 70.9 percent in no-U.S. portfolios and 65.9 percent in selected no-country records."
+    },
+    {
+      "role": "Interpretation",
+      "text": "Industry hiddenness therefore depends strongly on modality and geography, so a pooled industry leaderboard understates where backlog concentrates most severely."
+    },
+    {
+      "role": "Boundary",
+      "text": "Industry, sponsor, and intervention labels are registry-entered fields rather than audited corporate, legal, or therapeutic classifications."
+    }
+  ],
+  "notes": {
+    "app": "CT.gov Industry Family Repeaters dashboard",
+    "data": "249,507 eligible older closed interventional studies, with industry records grouped by intervention family and geography",
+    "code": "https://github.com/mahmood726-cyber/ctgov-industry-family-repeaters",
+    "doi": "",
+    "version": "1.0.0",
+    "date": "2026-03-29",
+    "validation": "FULL REGISTRY RUN"
+  },
+  "type": "methods",
+  "primary_estimand": "Industry sponsor missing-results counts within intervention families among eligible older CT.gov studies",
+  "validation": {
+    "status": "fail",
+    "checks": [
+      {
+        "name": "single paragraph",
+        "ok": true,
+        "detail": "Body must not contain blank-line paragraph breaks."
+      },
+      {
+        "name": "sentence count",
+        "ok": true,
+        "detail": "Found 7 sentences."
+      },
+      {
+        "name": "word count",
+        "ok": true,
+        "detail": "Found 156 words."
+      },
+      {
+        "name": "no headings",
+        "ok": true,
+        "detail": "No markdown headings allowed in body."
+      },
+      {
+        "name": "no links",
+        "ok": true,
+        "detail": "No links or DOI links allowed in body."
+      },
+      {
+        "name": "result sentence has interval",
+        "ok": true,
+        "detail": "Sentence 4 should include a quantitative result such as a percentage, count, or interval."
+      },
+      {
+        "name": "result sentence has estimand",
+        "ok": true,
+        "detail": "Sentence 4 should name an effect measure or test metric."
+      },
+      {
+        "name": "boundary sentence present",
+        "ok": false,
+        "detail": "Sentence 7 should express a limitation, harm, or scope boundary."
+      }
+    ]
+  },
+  "schema": "e156-v0.2"
+}
